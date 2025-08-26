@@ -1,0 +1,5 @@
+region                = "ap-south-1"
+project_name          = "trend"
+jenkins_instance_type = "t3.medium"
+key_pair_name         = "S3"       
+allowed_cidr          = "0.0.0.0/0"      
